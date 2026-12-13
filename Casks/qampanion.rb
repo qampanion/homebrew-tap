@@ -1,6 +1,6 @@
 cask "qampanion" do
-  version "0.0.77"
-  sha256 "0572b19dc16824db0e7db771eb330305259aa1951db1320b0005c0e0aa70957e"
+  version "0.0.78"
+  sha256 "21ddfc887e75420483f97cbd70d0c4f530d2d36c252c536de6d0d1b02c57a0eb"
 
   url "https://github.com/qampanion/qampanion/releases/download/v#{version}/Qampanion-#{version}.dmg"
   name "Qampanion"
@@ -8,7 +8,7 @@ cask "qampanion" do
   homepage "https://qampanion.com/"
 
   livecheck do
-    url "https://qampanion.com/releases/appcast.xml"
+    url "https://github.com/qampanion/qampanion/releases/latest/download/appcast.xml"
     strategy :sparkle
   end
 
