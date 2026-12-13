@@ -1,8 +1,8 @@
 cask "qampanion" do
-  version "0.0.72"
-  sha256 "6750abe0edf4b96fcc02b6f8ecbe0069543ede98532be270c5d1c77ca9b4a834"
+  version "0.0.77"
+  sha256 "0572b19dc16824db0e7db771eb330305259aa1951db1320b0005c0e0aa70957e"
 
-  url "https://qampanion.com/releases/Qampanion-#{version}.dmg"
+  url "https://github.com/qampanion/qampanion/releases/download/v#{version}/Qampanion-#{version}.dmg"
   name "Qampanion"
   desc "UI testing for iOS and Android apps, with a CLI and an MCP server for AI agents"
   homepage "https://qampanion.com/"
