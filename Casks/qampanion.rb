@@ -1,6 +1,6 @@
 cask "qampanion" do
-  version "0.0.79"
-  sha256 "534786b970789e96e3b22a7637a26a55a1e067038053debde3ae8bff08b05708"
+  version "0.0.80"
+  sha256 "3d26e683a691a15a5abbbfc938f36521829df84f403b19bfb06f4e4b7d34fe63"
 
   url "https://github.com/qampanion/qampanion/releases/download/v#{version}/Qampanion-#{version}.dmg"
   name "Qampanion"
