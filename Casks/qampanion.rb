@@ -4,7 +4,7 @@ cask "qampanion" do
 
   url "https://github.com/qampanion/qampanion/releases/download/v#{version}/Qampanion-#{version}.dmg"
   name "Qampanion"
-  desc "UI testing for iOS and Android apps, with a CLI and an MCP server for AI agents"
+  desc "UI testing for mobile and desktop apps, with a CLI and MCP server for AI agents"
   homepage "https://qampanion.com/"
 
   livecheck do
